@@ -6,7 +6,7 @@
 
 **.txt to .md**
 
-To generate `.md` file from `.txt` file, I'm using https://github.com/benbalter/WP-Readme-to-Github-Markdown
+To generate `.md` file from `.txt` file, I'm using [WP Readme to Github Markdown](https://github.com/benbalter/WP-Readme-to-Github-Markdown)
 
 Run the command from the root plugin directory
 `./vendor/bin/wp2md convert -i readme.txt -o README.md`

@@ -2,5 +2,5 @@ Use https://github.com/stephenharris/grunt-wp-deploy
 
 Commands:
 
-npm install grunt-wp-deploy --save-dev
-grunt wp_deploy
+1. npm install grunt-wp-deploy --save-dev
+2. grunt wp_deploy
